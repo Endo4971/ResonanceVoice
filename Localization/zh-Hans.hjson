@@ -1,0 +1,394 @@
+Mods: {
+	ResonanceVoice: {
+		HostOnly: 只有主机才能修改语音聊天规则。
+
+		Items: {
+			Silencer: {
+				DisplayName: 消音器
+				Tooltip:
+					'''
+					关闭近距离语音。使用无线电通话时，
+					附近未收到无线电信号的玩家只能听到含糊的哼声
+					附近的人仍可通过调到你所在频道的收音机听到你的声音
+					'''
+			}
+
+			Airhead: {
+				DisplayName: 风扇头
+				Tooltip:
+					'''
+					将你的头变成电风扇
+					对着麦克风说话，吹退前方的玩家和生物
+					气流射程为14格
+					'''
+			}
+
+			RadioMicrophone: {
+				DisplayName: 麦克风
+				Tooltip: 右键设置频道和拾音范围。
+			}
+
+			RadioReceiver: {
+				DisplayName: 收音机
+				Tooltip: 右键设置频道、音量和收听范围。
+			}
+		}
+
+		Configs: {
+			VoiceServerConfig: {
+				DisplayName: 服务器语音聊天
+
+				StormInterference: {
+					Label: 风暴中的无线电干扰
+					Tooltip: 沙尘暴、暴风雪和雷暴会干扰无线电语音的接收和发送。附近语音不受影响。
+				}
+
+				StormStrength: {
+					Label: 风暴无线电干扰强度 (%)
+					Tooltip: 0% 关闭效果，100% 为默认强度，200% 为最大强度。
+				}
+
+				UnderwaterVoice: {
+					Label: 水下语音
+					Tooltip: 说话者的头部浸入水中时启用两种水下效果。
+				}
+
+				UnderwaterVoiceStrength: {
+					Label: 水下人声效果强度 (%)
+					Tooltip: 调节人声的低沉程度和反射效果。设为 0% 时，声音和在陆地上一样。
+				}
+
+				BubbleVolume: {
+					Label: 气泡音量 (%)
+					Tooltip: 0% 关闭气泡声，100% 为正常音量。角色能在水下呼吸时不会有气泡声。
+				}
+
+				MonstersHearPlayers: {
+					Label: 怪物能听到玩家说话
+					Tooltip: 轻声说话、正常说话和大喊可分别吸引12、24和40格内的敌人。装备消音器可隐藏声音。
+				}
+
+				LowHealthHallucinations: {
+					Label: 低生命值时产生幻听
+					Tooltip: 生命值低于30%时，听到的其他玩家的声音会略微失真。生命值越低，效果越明显。
+				}
+
+				CaveEcho: {
+					Label: 洞穴回声
+					Tooltip: 在地下添加回声，小屋和废弃房屋内除外。
+				}
+
+				CaveEchoStrength: {
+					Label: 洞穴回声强度 (%)
+					Tooltip: 0% 关闭效果，100% 为默认强度，200% 为最大强度。
+				}
+
+				AllowHighBitrate: {
+					Label: 允许 192 kbps
+					Tooltip: 默认最高码率为 128 kbps。玩家较多时，使用 192 kbps 可能导致语音不稳定。
+				}
+
+				AllowGhostVoice: {
+					Label: 允许幽灵说话
+					Tooltip: 幽灵可以在 12 格内低语。关闭后，幽灵只能收听。
+				}
+
+				AllowRadio: {
+					Label: 允许使用对讲机
+					Tooltip: 关闭后仅可使用附近语音。所有频道（含 0000）均无法收发语音。
+				}
+
+				RequireRadioHold: {
+					Label: 强制按住无线电键说话
+					Tooltip: 所有玩家必须按住无线电按键才能发言。松开后默认继续传输 1 秒，每位玩家都可以调整此延迟。
+				}
+
+				AutoDisableRadio: {
+					Label: 自动关闭无线电发射
+					Tooltip: 一段时间未使用无线电说话后切换至附近语音。耳机和麦克风状态保持不变。
+				}
+
+				RadioIdleSeconds: {
+					Label: 无线电空闲时间（秒）
+					Tooltip: 可设置为 5 至 3600 秒。使用无线电说话会重新计时。
+				}
+
+				AllowBroadcast: {
+					Label: 允许通过 0000 全频广播
+					Tooltip: 关闭后无法通过 0000 向所有频道广播。频道 0001 至 9999 仍可正常使用。
+				}
+			}
+		}
+
+		UI: {
+			HoldRadio: 无线电（按住）
+			RadioToggleMode: 切换
+			RadioHoldMode: 按住
+			RadioHoldForced: 按住（服务器）
+			RadioControlHint: 点击切换无线电操作方式。
+			RadioControlLocked: 此服务器要求按住按键才能使用无线电发言。
+			HoldRadioHint: 按住说话。可在下方设置松开延迟。
+			RadioRelease: 松开延迟
+			RadioReleaseHint: 松开按键后继续通过无线电传输语音的时间。
+			SecondsShort: 秒
+			RadioIdleNotice: 无线电因空闲已关闭，已切换至附近语音。
+			VoiceWaves: 语音波纹
+			BoxWaves: 收音机波纹
+			BoxVolume: 音量
+			BoxRadius: 半径（格）
+			GhostMuted: 幽灵无法说话
+			Whisper: 低语
+			RespawnMute: 复活前无法说话
+			WhisperHint: 幽灵只能在 12 格范围内低语，不能使用对讲机发言。
+			ConsentTitle: 麦克风权限
+			ConsentCapture: 此模组会通过麦克风录制你的声音。
+			ConsentProcessing: 模组会在你的设备上处理声音，例如降低背景噪声。
+			ConsentServer: 多人游戏时，模组会将你的声音发送到游戏服务器。
+			ConsentNear: 即使你通过对讲机说话，90 格内的玩家也能听见你。
+			ConsentRadio: 同一频道中开启接收的玩家都能听见你。
+			ConsentBroadcast: 如果服务器允许，0000 频道会向所有频道广播。
+			MicRelay: 放置的麦克风会将附近的语音转发到无线电频道。
+			ConsentBox: 玩家可以放置收音机并调到你的频道。
+			ConsentBoxAudience: 收音机开启后，附近的玩家即使没开耳机也能听到你的声音。
+			GuideWho: 谁能听到我？
+			GuideTitle: 语音聊天快速指南
+			GuideNearby: 多人游戏时直接说话即可，无需按键，附近的玩家就能听见你。
+			GuidePanel: 打开面板，点击 ? 查看本指南。
+			GuideMic: 开启或关闭麦克风。
+			GuideHold: 按住此键用对讲机说话。
+			GuideToggle: 按一下使用对讲机，再按一下切回附近语音。
+			GuideHeadset: 开启或关闭对讲机接收功能。
+			GuideChannel: 在“通话”选项卡中点击频道号码。
+			GuideEnter: 输入朋友的频道号码，按 Enter 确认。
+			GuidePaused: 首次阅读本指南时，麦克风保持关闭。
+			GuideUnbound: 未绑定
+			GuideDone: 知道了
+			GuideBack: 返回
+			ConsentOff: 在你同意之前，麦克风将保持关闭。
+			ConsentLater: 稍后
+			ConsentAccept: 接受
+			IconAlpha: 透明度
+			IconAlphaHelp: 0% 完全显示图标，100% 隐藏图标。
+			Tilde: ~
+			Comma: ","
+			Off: 关
+			RadioTab: 通话
+			AudioTab: 音频
+			PlayersTab: 玩家
+			DuckingTab: 压低音量
+			EnhanceTab: 语音增强
+			Online: 在线
+			Solo: 单人
+			ResetSection: 重置此页
+			BadgeHelp: 点击切换图标显示方式：常驻、弹出 2 秒或隐藏。
+			NearbyOnly: 只有 90 格内的玩家能听到你的声音。
+			ChannelLimit: 可用频道 0001–9999。全频广播已禁用。
+			ChannelLimitEdit: 0001–9999   回车保存   Esc 取消
+			BroadcastHint: 0000   所有频道 • 音量 50%
+			ChannelHint: 点击频道号即可修改。
+			ChannelEdit: 回车保存   Esc 取消
+			AutoBitrate: 自动
+			AutoBitrateHint: 自动模式为每位听众单独调整比特率。
+			BitrateLimit: 服务器限制语音码率最高为 128 kbps。
+			TestHint: 只有你能听到测试音频。请佩戴耳机。
+			DuckingHint: 0% 为静音，100% 为原始音量。
+			PlayersHint: 将玩家的音量调至 0% 即可静音。
+			InputError: 麦克风不可用。请检查设备和权限。
+			OutputError: 请检查音频输出设备。
+			ChannelRange: 请选择 0000–9999
+			LimitedRange: 请选择 0001–9999
+			Channel: 频道
+			Radio: 对讲机
+			Nearby: 附近
+			Headset: 耳机
+			On: 开
+			Proximity: 附近语音
+			RadioHud: 对讲机指示器
+			Speakers: 正在说话的玩家
+			MicMuted: 麦克风已静音
+			Microphone: 麦克风
+			NearbyVoices: 附近语音
+			Display: 显示
+			WaveAlpha: 声波透明度
+			Waves: 语音声波
+			Mouth: 嘴部动画
+			MyIcons: 我的图标
+			OthersIcons: 其他玩家图标
+			Always: 常驻
+			Popup: 弹出
+			IconsOff: 隐藏
+			StopTest: 停止测试
+			MicTest: 测试麦克风
+			UnmuteFirst: 请先开启麦克风
+			Calibrate: 校准
+			Gate: 噪声门限
+			Db: dB
+			Leveling: 自动增益
+			Kbps: kbps
+			Denoiser: 降噪
+			Echo: 回声消除
+			Input: 输入
+			Output: 输出
+			DuckingLink: 说话时的游戏音量  >
+			ResetSettings: 重置所有设置
+			MicAndReceiverOn: 将开启麦克风和对讲机接收功能。
+			MicOnlyOn: 将开启麦克风。对讲机仍将禁用。
+			ResetAllPrompt: 重置 Resonance Voice Pro 设置？
+			ResetLineOne: 将重置语音配置、音频设备、所有玩家的音量、
+			ResetLineTwo: 动画和音量压低设置。
+			ResetChannel: 附近语音模式。频道 0001。
+			ResetPrompt: 重置“{0}”设置？
+			ResetRadio: 附近语音、频道 0001、图标和动画。
+			ResetVolumes: 麦克风 125%，附近语音 200%，对讲机 190%。
+			ResetAudio: 系统默认设备，麦克风 125%，Opus 自动。
+			ResetGate: 门限 -48 dB，开启自动增益和回声消除。
+			KeepProfile: 保留语音配置和降噪设置。
+			ResetPlayers: 所有玩家的音量将恢复到 100%。
+			IncludeOffline: 也包括当前离线的玩家。
+			UnmutePlayers: 你将重新听到已静音玩家的声音。
+			ResetDuckingOne: 有人说话时，音乐、音效和环境音
+			ResetDuckingTwo: 将降至原音量的 10%。
+			ResetSelfDucking: 自己说话时不再压低游戏音量。
+			ResetProfile: 将启用带 RNNoise 的自然配置。
+			ResetStudio: Studio AI 将恢复为均衡模式。
+			ClearProfiles: 将清除自定义配置和校准结果。
+			KeepKeys: 保留 tModLoader 按键绑定。
+			Cancel: 取消
+			ResetAll: 全部重置
+			ResetDone: 已重置设置
+			ResetError: 无法保存设置
+			GameVolume: 说话时的游戏音量
+			Music: 音乐
+			Effects: 音效
+			Ambient: 环境音
+			VadDuck: 仅在检测到语音时降低游戏音量 (Silero VAD)
+			MuteNoise: 自动静音背景噪声
+			VadHint: 单独检测每位玩家的语音。
+			MuteNoiseHint: 在说话间隙自动静音，不额外增加延迟。
+			AdaptiveBuffer: 自适应语音缓冲
+			AdaptiveBufferHint: 每位玩家的缓冲时间为 20–200 毫秒。关闭后固定为 80 毫秒。
+			VadMissing: Silero VAD 不可用。已改为根据音量降低游戏音量。
+			DuckSelf: 自己说话时压低音量
+			DefaultVolumes: 默认   10% / 10% / 10%
+			DefaultDevice: 系统默认
+			EmptyPlayers: 此处会显示当前世界中的其他玩家。
+			SilencedNearby: 消音器 · 近距离语音已关闭
+			MutedStatus: 麦克风已静音
+			Monitor: 麦克风测试
+			All: 全频
+			Near: 附近
+			ChannelReply: 频道
+			RadioDisabled: 服务器已禁用对讲机
+			BroadcastDisabled: 服务器已禁用频道 0000
+			Panel: 语音面板
+			Retuned: 0000 已禁用 • 切至 0001
+			Receiving: 接收开启
+			ReceiverOff: 接收关闭
+			Muted: 麦克风已静音
+			ZeroMic: 麦克风音量 0%
+			Unmuted: 麦克风已开启
+			SaveFailed: 无法保存设置
+			Basic: 基础
+			LoadingDeep: 正在加载 DeepFilterNet… 暂用基础降噪。
+			MissingDeep: DeepFilterNet 不可用。已启用基础降噪。
+			MissingRnNoise: RNNoise 不可用。已启用基础降噪。
+			LoadingNova: 正在加载 NovaSR… 暂用均衡模式。
+			MissingNova: NovaSR 不可用。已启用均衡模式。
+			NovaWarning: NovaSR • 最高模式可能会大幅增加 CPU 负载。
+			CalibratedHint: 麦克风已校准 • 在音频页调整增益和门限
+			LightHint: 减轻齿音 • CPU 负载低
+			BalancedHint: 减轻齿音 • DeepFilterNet 3 • 约 43 毫秒
+			DeepHint: DeepFilterNet 3 • 延迟约 43 毫秒 • 本地处理
+			LocalTest: 仅在本机测试。请佩戴耳机。
+			OriginalHint: 效果已关闭。其他选项见音频页。
+			NaturalHint: 轻微调整音色，适合日常对话。
+			PoorHint: 减少低频轰鸣，让人声更清晰。
+			WarmHint: 低音更温暖，音量更均匀。
+			CustomHint: 切换配置时会保留你的调整。
+			Personal: 个人 Studio AI
+			Original: 原声
+			Natural: 自然
+			PoorMic: 低品质麦克风
+			StudioVoice: AI 录音室人声
+			Warm: 温暖
+			Custom: 自定义
+			Profile: 配置
+			Equalizer: 均衡器
+			Compressor: 压缩器
+			Room: 房间校正
+			Dereverb: 去混响
+			Bass: 低频
+			Mid: 中频
+			Treble: 高频
+			Threshold: 压缩门限
+			Ratio: 压缩比
+			Maximum: 最高
+			Balanced: 均衡
+			Light: 轻量
+			Studio: Studio AI
+			Calibration: 麦克风校准
+			Paused: 语音聊天已暂停 • 录音仅保存在内存中
+			BasicNoise: 基础降噪
+			CalibrationWarning: 使用最高模式校准可能会大幅增加 CPU 负载。
+			LightTip: 若帧率下降或声音断续，请选择轻量模式。
+			QuietTip: 戴上耳机，前 5 秒保持安静。
+			ReadTip: 然后朗读 15 秒，对比处理前后的录音。
+			Resume: 退出校准后将恢复语音聊天。
+			Start: 开始
+			Loading: 正在本地加载模型…
+			SilenceStart: 录音开始后，请先保持安静 5 秒。
+			Compare: 正在对比处理前后的声音
+			Recorded: 录音已完成，可以停止说话了。
+			Adjusting: 正在调整增益、噪声门限和均衡器。
+			QuietTime: 请保持安静 • 还剩 {0} 秒
+			Measuring: 正在测量背景噪声，请暂时不要说话。
+			ReadTime: 请朗读 • 还剩 {0} 秒
+			PassageOne: 你听见屋外淅淅沥沥的雨声了吗？
+			PassageTwo: 我在那座古老的石桥旁发现了一个宝箱。
+			PassageThree: 带上六支火把，顺着梯子爬下来找我。
+			PassageFour: 现在我要打开对讲机了。能听清我的声音吗？
+			Repeat: 如果还有时间，请重复朗读。
+			Enabled: 开
+			Disabled: 关
+			NoiseResult: 噪声 {0} → {1} dB • 人声 {2} → {3} dB
+			GainResult: 麦克风 {0}% • 门限 {1} dB • {2}
+			EffectsResult: 削波修复 {0} • 去混响 {1}
+			EqualizerResult: 均衡器 {0} / {1} / {2} dB • 自动增益已关闭
+			RetrySave: 保存失败，请重试。
+			Clipping: 检测到削波。请降低系统麦克风增益。
+			CompareTip: 请戴上耳机，对比同一句话的效果。
+			Stop: 停止
+			Before: 处理前
+			After: 处理后
+			CpuWarning: 最高模式可能会大幅增加 CPU 负载。
+			Retry: 重试
+			Apply: 应用
+			Saved: 配置已保存
+			ReplaceProfile: 应用后将替换原有的校准结果、增益和门限设置。
+			ModelError: 所选模型不可用。
+			ChooseLight: 请点击重试并选择负载更低的模式。
+			NoChanges: 设置未更改。
+			Failed: 无法完成测试。
+			CheckAudio: 请检查音频设备并重试。
+			TooQuiet: 人声太轻或背景噪声太大。
+			MoveCloser: 请检查输入设备并靠近麦克风。
+			StaySilent: 前 5 秒请保持安静。
+			Discard: 退出时将删除录音。取消会保留原有设置。
+			Declipper: 削波修复
+		}
+
+		Keybinds: {
+			Microphone.DisplayName: 开关麦克风
+			Panel.DisplayName: 语音面板
+			Transmitter.DisplayName: 附近 / 对讲机
+			Headset.DisplayName: 对讲机接收
+		}
+
+		Commands: {
+			Radio: {
+				Usage: /radio [0-9999]
+				Description: 选择对讲机频道或打开语音面板
+			}
+		}
+	}
+}

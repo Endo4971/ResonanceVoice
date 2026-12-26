@@ -1,0 +1,394 @@
+Mods: {
+	ResonanceVoice: {
+		HostOnly: Nur der Host darf die Sprachchat-Regeln ändern.
+
+		Items: {
+			Silencer: {
+				DisplayName: Schalldämpfer
+				Tooltip:
+					'''
+					Schaltet die lokale Stimme stumm. Wer deinen Funkspruch nicht
+					empfängt, hört in der Nähe nur gedämpftes Murmeln
+					Über Funkempfänger auf deinem Kanal kann man dich weiterhin hören
+					'''
+			}
+
+			Airhead: {
+				DisplayName: Luftkopf
+				Tooltip:
+					'''
+					Verwandelt deinen Kopf in einen Ventilator
+					Sprich ins Mikrofon, um Spieler und Kreaturen vor dir wegzupusten
+					Reichweite von 14 Blöcken
+					'''
+			}
+
+			RadioMicrophone: {
+				DisplayName: Mikrofon
+				Tooltip: Rechtsklick zum Einstellen von Kanal und Reichweite.
+			}
+
+			RadioReceiver: {
+				DisplayName: Radioempfänger
+				Tooltip: Rechtsklick für Kanal, Lautstärke und Reichweite.
+			}
+		}
+
+		Configs: {
+			VoiceServerConfig: {
+				DisplayName: Sprachchat auf dem Server
+
+				StormInterference: {
+					Label: Funkstörungen bei Sturm
+					Tooltip: Sandstürme, Schneestürme und Gewitter stören den Funkempfang und das Senden. Der Umgebungschat bleibt klar.
+				}
+
+				StormStrength: {
+					Label: Stärke der Funkstörungen bei Sturm (%)
+					Tooltip: 0% aus, 100% Standard, 200% maximale Stärke.
+				}
+
+				UnderwaterVoice: {
+					Label: Stimme unter Wasser
+					Tooltip: Aktiviert beide Effekte, wenn der Kopf des Sprechers unter Wasser ist.
+				}
+
+				UnderwaterVoiceStrength: {
+					Label: Stimmdämpfung unter Wasser (%)
+					Tooltip: Regelt die Dämpfung und Reflexion der Stimme. Bei 0% klingt sie wie an Land.
+				}
+
+				BubbleVolume: {
+					Label: Lautstärke der Blasen (%)
+					Tooltip: 0% schaltet das Blubbern aus, 100% ist normal. Wer unter Wasser atmen kann, erzeugt keine Blasen.
+				}
+
+				MonstersHearPlayers: {
+					Label: Monster hören Spieler
+					Tooltip: Leise Stimmen locken Gegner im Umkreis von 12 Blöcken an, normale bis 24 und Schreie bis 40. Der Schalldämpfer verbirgt die Stimme.
+				}
+
+				LowHealthHallucinations: {
+					Label: Halluzinationen bei wenig Leben
+					Tooltip: Unter 30% Leben klingen andere Stimmen leicht verzerrt. Der Effekt nimmt mit sinkendem Leben zu.
+				}
+
+				CaveEcho: {
+					Label: Höhlenecho
+					Tooltip: Unter der Erde hallen Stimmen, außer in Hütten und verlassenen Häusern.
+				}
+
+				CaveEchoStrength: {
+					Label: Stärke des Höhlenechos (%)
+					Tooltip: 0% aus, 100% Standard, 200% maximale Stärke.
+				}
+
+				AllowHighBitrate: {
+					Label: 192 kbit/s erlauben
+					Tooltip: Standardlimit: 128 kbit/s. Bei vielen Spielern kann der Sprachchat mit 192 kbit/s instabil werden.
+				}
+
+				AllowGhostVoice: {
+					Label: Geister dürfen sprechen
+					Tooltip: Geister können im Umkreis von 12 Blöcken flüstern. Ist die Option aus, können sie nur zuhören.
+				}
+
+				AllowRadio: {
+					Label: Funk erlauben
+					Tooltip: Ausschalten für reinen Umgebungschat. Sperrt Senden und Empfang auf allen Kanälen einschließlich 0000.
+				}
+
+				RequireRadioHold: {
+					Label: Funktaste gedrückt halten
+					Tooltip: Alle müssen die Funktaste zum Senden halten. Nach dem Loslassen wird standardmäßig noch 1 Sekunde gesendet. Jeder kann die Dauer anpassen.
+				}
+
+				AutoDisableRadio: {
+					Label: Funk automatisch ausschalten
+					Tooltip: Nach einer Sprechpause zum Umgebungschat wechseln. Kopfhörer und Mikrofon bleiben unverändert.
+				}
+
+				RadioIdleSeconds: {
+					Label: Funkpause (Sekunden)
+					Tooltip: 5 bis 3600 Sekunden. Sprechen über Funk startet den Timer erneut.
+				}
+
+				AllowBroadcast: {
+					Label: Rundruf auf 0000 erlauben
+					Tooltip: Ausschalten sperrt den Rundruf auf 0000. Die Kanäle 0001 bis 9999 bleiben verfügbar.
+				}
+			}
+		}
+
+		UI: {
+			HoldRadio: Funk (halten)
+			RadioToggleMode: Umschalten
+			RadioHoldMode: Halten
+			RadioHoldForced: Halten (Server)
+			RadioControlHint: Klicken, um die Funksteuerung zu wechseln.
+			RadioControlLocked: Der Server verlangt, die Funktaste gedrückt zu halten.
+			HoldRadioHint: Zum Funken halten. Nachlauf unten einstellen.
+			RadioRelease: Nachlauf
+			RadioReleaseHint: So lange sendet das Funkgerät nach dem Loslassen weiter.
+			SecondsShort: s
+			RadioIdleNotice: Funk wegen Inaktivität aus. Umgebungschat aktiv.
+			VoiceWaves: Sprachwellen
+			BoxWaves: Empfängerwellen
+			BoxVolume: Lautstärke
+			BoxRadius: Radius (Blöcke)
+			GhostMuted: Geister stummgeschaltet
+			Whisper: Flüstern
+			RespawnMute: Stumm bis zum Respawn
+			WhisperHint: Geister können bis zu 12 Blöcke weit flüstern, aber nicht funken.
+			ConsentTitle: Mikrofonzugriff
+			ConsentCapture: Die Mod nimmt deine Stimme über das Mikrofon auf.
+			ConsentProcessing: Sie verarbeitet den Ton lokal, etwa um Rauschen zu mindern.
+			ConsentServer: Im Mehrspielermodus geht deine Stimme an den Spielserver.
+			ConsentNear: Im Umkreis von 90 Blöcken hört man dich auch beim Funken.
+			ConsentRadio: Wer deinen Kanal empfängt, kann dich hören.
+			ConsentBroadcast: Erlaubt es der Server, sendet Kanal 0000 auf allen Kanälen.
+			MicRelay: Platzierte Mikrofone funken Stimmen aus der Nähe weiter.
+			ConsentBox: Spieler können einen Empfänger aufstellen und deinen Kanal wählen.
+			ConsentBoxAudience: Ist er an, hört man dich in seiner Nähe auch ohne Kopfhörer.
+			GuideWho: Wer hört mich?
+			GuideTitle: So geht der Sprachchat
+			GuideNearby: Sprich im Mehrspielermodus einfach los. In der Nähe hört man dich.
+			GuidePanel: Öffne das Menü. Mit ? siehst du diese Anleitung.
+			GuideMic: Schalte dein Mikrofon ein oder aus.
+			GuideHold: Halte die Taste beim Funken gedrückt.
+			GuideToggle: Drücke zum Funken, erneut zum Sprechen vor Ort.
+			GuideHeadset: Schalte den Funkempfang ein oder aus.
+			GuideChannel: Klicke im Funkmenü auf die Kanalnummer.
+			GuideEnter: Gib den Kanal deiner Freunde ein und drücke Enter.
+			GuidePaused: Beim ersten Lesen bleibt dein Mikrofon ausgeschaltet.
+			GuideUnbound: Unbelegt
+			GuideDone: Verstanden
+			GuideBack: Zurück
+			ConsentOff: Ohne Zustimmung bleibt das Mikrofon aus.
+			ConsentLater: Später
+			ConsentAccept: Akzeptieren
+			IconAlpha: Transparenz
+			IconAlphaHelp: 0% zeigt die Symbole vollständig, 100% blendet sie aus.
+			Tilde: ~
+			Comma: ","
+			Off: Aus
+			RadioTab: Funk
+			AudioTab: Audio
+			PlayersTab: Spieler
+			DuckingTab: Dämpfung
+			EnhanceTab: Stimmfilter
+			Online: ONLINE
+			Solo: SOLO
+			ResetSection: Tab zurücksetzen
+			BadgeHelp: Klicken für kleine Symbole, 2 s Einblendung oder Aus.
+			NearbyOnly: Nur Spieler im Umkreis von 90 Blöcken hören dich.
+			ChannelLimit: Kanäle 0001–9999. Rundruf deaktiviert.
+			ChannelLimitEdit: 0001–9999   Enter – speichern   Esc – abbrechen
+			BroadcastHint: 0000   Alle Kanäle • 50% Lautstärke
+			ChannelHint: Klicke zum Ändern auf die Kanalnummer.
+			ChannelEdit: Enter – speichern   Esc – abbrechen
+			AutoBitrate: Auto
+			AutoBitrateHint: Auto passt die Bitrate für jeden Zuhörer einzeln an.
+			BitrateLimit: Serverlimit: 128 kbit/s.
+			TestHint: Nur du hörst den Test. Nutze Kopfhörer.
+			DuckingHint: 0% schaltet stumm, 100% lässt die Lautstärke unverändert.
+			PlayersHint: Stelle einen Spieler auf 0%, um ihn stummzuschalten.
+			InputError: Mikrofon fehlt. Prüfe Gerät und Zugriff.
+			OutputError: Prüfe das Ausgabegerät.
+			ChannelRange: Kanal 0000–9999 wählen
+			LimitedRange: Kanal 0001–9999 wählen
+			Channel: Kanal
+			Radio: Funk
+			Nearby: Nähe
+			Headset: Kopfhörer
+			On: Ein
+			Proximity: Umgebungschat
+			RadioHud: Funkanzeige
+			Speakers: Wer spricht
+			MicMuted: Mikro aus
+			Microphone: Mikrofon
+			NearbyVoices: Stimmen in der Nähe
+			Display: Anzeige
+			WaveAlpha: Wellentransparenz
+			Waves: Schallwellen
+			Mouth: Mundbewegung
+			MyIcons: Meine Symbole
+			OthersIcons: Andere Spieler
+			Always: Immer
+			Popup: Kurz
+			IconsOff: Aus
+			StopTest: Test stoppen
+			MicTest: Mikrofon testen
+			UnmuteFirst: Erst Mikro einschalten
+			Calibrate: Kalibrieren
+			Gate: Rauschschwelle
+			Db: dB
+			Leveling: Auto-Pegel
+			Kbps: kbit/s
+			Denoiser: Filter
+			Echo: Echofilter
+			Input: Eingang
+			Output: Ausgang
+			DuckingLink: Spielton bei Sprache  >
+			ResetSettings: Alles zurücksetzen
+			MicAndReceiverOn: Mikrofon und Funkempfang werden aktiviert.
+			MicOnlyOn: Mikrofon an. Funk bleibt deaktiviert.
+			ResetAllPrompt: Resonance Voice Pro zurücksetzen?
+			ResetLineOne: Stimmprofil, Geräte und Spielerlautstärken
+			ResetLineTwo: sowie Animationen und Dämpfung werden zurückgesetzt.
+			ResetChannel: Nahbereich. Kanal 0001.
+			ResetPrompt: „{0}“ zurücksetzen?
+			ResetRadio: Nahbereich, Kanal 0001, Symbole und Animationen.
+			ResetVolumes: Mikro 125%, Nähe 200%, Funk 190%.
+			ResetAudio: Systemgeräte, Mikro 125%, Opus Auto.
+			ResetGate: Schwelle -48 dB, Auto-Pegel und Echofilter an.
+			KeepProfile: Stimmprofil und Rauschfilter bleiben erhalten.
+			ResetPlayers: Alle Spielerlautstärken werden auf 100% gesetzt.
+			IncludeOffline: Das gilt auch für Spieler, die offline sind.
+			UnmutePlayers: Stummgeschaltete Spieler sind wieder hörbar.
+			ResetDuckingOne: Bei Sprache werden Musik, Effekte und Umgebung
+			ResetDuckingTwo: auf 10% der ursprünglichen Lautstärke gesenkt.
+			ResetSelfDucking: Deine Stimme dämpft das Spiel nicht mehr.
+			ResetProfile: Profil „Natürlich“ mit RNNoise wird aktiviert.
+			ResetStudio: Studio AI wechselt zu „Ausgewogen“.
+			ClearProfiles: Eigene Einstellungen und Kalibrierung werden gelöscht.
+			KeepKeys: Tastenbelegung in tModLoader bleibt erhalten.
+			Cancel: Abbrechen
+			ResetAll: Alles zurücksetzen
+			ResetDone: Zurückgesetzt
+			ResetError: Speichern fehlgeschlagen
+			GameVolume: Spiellautstärke bei Sprache
+			Music: Musik
+			Effects: Soundeffekte
+			Ambient: Umgebung
+			VadDuck: Spiel nur bei Sprache leiser stellen (Silero VAD)
+			MuteNoise: Störgeräusche automatisch stummschalten
+			VadHint: Erkennt Sprache für jeden Spieler einzeln.
+			MuteNoiseHint: Schaltet Geräusche in Sprechpausen ohne Zusatzpuffer stumm.
+			AdaptiveBuffer: Adaptiver Sprachpuffer
+			AdaptiveBufferHint: 20–200 ms pro Stimme. Ausgeschaltet immer 80 ms.
+			VadMissing: Silero VAD fehlt. Absenkung nach Lautstärke.
+			DuckSelf: Auch bei meiner Stimme dämpfen
+			DefaultVolumes: Standard   10% / 10% / 10%
+			DefaultDevice: Systemstandard
+			EmptyPlayers: Hier erscheinen die anderen Spieler der Welt.
+			SilencedNearby: Schalldämpfer · Lokal stumm
+			MutedStatus: Mikro aus
+			Monitor: Mikrofontest
+			All: Alle
+			Near: Nähe
+			ChannelReply: Kanal
+			RadioDisabled: Funk vom Server gesperrt
+			BroadcastDisabled: Server sperrt 0000
+			Panel: Sprachmenü
+			Retuned: 0000 gesperrt • jetzt 0001
+			Receiving: Empfang an
+			ReceiverOff: Empfang aus
+			Muted: Mikro aus
+			ZeroMic: Mikropegel 0%
+			Unmuted: Mikro an
+			SaveFailed: Speichern fehlgeschlagen
+			Basic: Basis
+			LoadingDeep: DeepFilterNet lädt… Basisfilter aktiv.
+			MissingDeep: DeepFilterNet fehlt. Basisfilter aktiv.
+			MissingRnNoise: RNNoise fehlt. Basisfilter aktiv.
+			LoadingNova: NovaSR lädt… Modus „Ausgewogen“ aktiv.
+			MissingNova: NovaSR fehlt. Modus „Ausgewogen“ aktiv.
+			NovaWarning: NovaSR • Maximum kann die CPU stark belasten.
+			CalibratedHint: Kalibriert • Pegel und Schwelle unter Audio
+			LightHint: Mildere Zischlaute • geringe CPU-Last
+			BalancedHint: Mildere Zischlaute • DeepFilterNet 3 • ca. 43 ms
+			DeepHint: DeepFilterNet 3 • ca. 43 ms Verzögerung • lokal
+			LocalTest: Lokaler Test. Nutze Kopfhörer.
+			OriginalHint: Effekte aus. Weitere Optionen unter Audio.
+			NaturalHint: Sanfte Stimmkorrektur für Gespräche.
+			PoorHint: Weniger Brummen, klarere Sprache.
+			WarmHint: Wärmere Bässe und gleichmäßigere Lautstärke.
+			CustomHint: Beim Profilwechsel bleiben deine Einstellungen erhalten.
+			Personal: Mein Studio AI
+			Original: Original
+			Natural: Natürlich
+			PoorMic: Schwaches Mikrofon
+			StudioVoice: Studiostimme AI
+			Warm: Warm
+			Custom: Eigene Werte
+			Profile: Profil
+			Equalizer: Equalizer
+			Compressor: Kompressor
+			Room: Raum
+			Dereverb: Enthallung
+			Bass: Bässe
+			Mid: Mitten
+			Treble: Höhen
+			Threshold: Kompressorschwelle
+			Ratio: Verhältnis
+			Maximum: Maximum
+			Balanced: Ausgewogen
+			Light: Leicht
+			Studio: Studio AI
+			Calibration: Mikrofon kalibrieren
+			Paused: Sprachchat pausiert • Aufnahme nur im RAM
+			BasicNoise: Basis-Rauschfilter
+			CalibrationWarning: Kalibrierung auf Maximum kann die CPU stark belasten.
+			LightTip: Bei FPS-Einbrüchen oder Tonaussetzern „Leicht“ wählen.
+			QuietTip: Setze Kopfhörer auf und sei 5 Sekunden still.
+			ReadTip: Lies dann 15 Sekunden vor und vergleiche die Aufnahmen.
+			Resume: Beim Verlassen geht der Sprachchat weiter.
+			Start: Start
+			Loading: Modelle werden lokal geladen…
+			SilenceStart: Die Aufnahme beginnt mit 5 Sekunden Stille.
+			Compare: Vergleich von Original und bearbeitetem Ton
+			Recorded: Aufnahme beendet. Du kannst aufhören zu sprechen.
+			Adjusting: Verstärkung, Schwelle und Equalizer werden angepasst.
+			QuietTime: Noch {0} s still bleiben
+			Measuring: Wir messen die Raumgeräusche. Noch nicht sprechen.
+			ReadTime: Laut vorlesen • noch {0} s
+			PassageOne: Hörst du den Regen draußen vor dem Haus?
+			PassageTwo: Ich habe an der alten Steinbrücke eine Truhe gefunden.
+			PassageThree: Nimm sechs Fackeln und steig die Leiter hinunter.
+			PassageFour: Ich schalte jetzt auf Funk. Hörst du mich gut?
+			Repeat: Wenn noch Zeit bleibt, lies den Text erneut.
+			Enabled: ein
+			Disabled: aus
+			NoiseResult: Rauschen {0} → {1} dB • Stimme {2} → {3} dB
+			GainResult: Mikro {0}% • Schwelle {1} dB • {2}
+			EffectsResult: Declipper {0} • Enthallung {1}
+			EqualizerResult: EQ {0} / {1} / {2} dB • Auto-Pegel aus
+			RetrySave: Speichern fehlgeschlagen. Versuche es erneut.
+			Clipping: Übersteuerung. Senke den Mikrofonpegel im System.
+			CompareTip: Vergleiche denselben Satz mit Kopfhörern.
+			Stop: Stopp
+			Before: Vorher
+			After: Nachher
+			CpuWarning: Maximum kann die CPU stark belasten.
+			Retry: Wiederholen
+			Apply: Übernehmen
+			Saved: Profil gespeichert
+			ReplaceProfile: Ersetzt die bisherige Kalibrierung, Verstärkung und Schwelle.
+			ModelError: Das gewählte Modell ist nicht verfügbar.
+			ChooseLight: Wähle „Wiederholen“ und einen leichteren Modus.
+			NoChanges: Deine Einstellungen bleiben unverändert.
+			Failed: Der Test konnte nicht abgeschlossen werden.
+			CheckAudio: Prüfe die Audiogeräte und versuche es erneut.
+			TooQuiet: Stimme zu leise oder Hintergrund zu laut.
+			MoveCloser: Prüfe den Eingang und geh näher ans Mikrofon.
+			StaySilent: Sei in den ersten 5 Sekunden still.
+			Discard: Beim Verlassen wird die Aufnahme gelöscht. Abbrechen behält die Einstellungen.
+			Declipper: Declipper
+		}
+
+		Keybinds: {
+			Microphone.DisplayName: Mikro an/aus
+			Panel.DisplayName: Sprachmenü
+			Transmitter.DisplayName: Nähe / Funk
+			Headset.DisplayName: Funkempfang
+		}
+
+		Commands: {
+			Radio: {
+				Usage: /radio [0-9999]
+				Description: Funkkanal wählen oder Sprachmenü öffnen
+			}
+		}
+	}
+}

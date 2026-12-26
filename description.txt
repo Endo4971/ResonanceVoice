@@ -1,0 +1,6 @@
+Resonance Voice Pro
+Private submission for tModLoader moderation review. Requesting a Rule 3 exemption for bundled RNNoise and ONNX Runtime binaries and clarification on use of SDL2 supplied by tModLoader. Not intended for public distribution pending review.
+
+Позиционный голосовой чат и рация с 10000 каналами. Студийный голос AI с тремя режимами обработки на процессоре, NovaSR, DeepFilterNet 3 и RNNoise на выбор, эквалайзер, компрессор и проверка микрофона в игре. Мод записывает голос с микрофона и в сетевой игре передаёт его на сервер только после согласия игрока. V открывает панель связи. Для игры по сети нужен один и тот же мод на сервере и у игроков.
+
+Proximity voice chat and a 10000-channel radio. Only after you accept, the mod captures your microphone audio and sends your voice to the server in multiplayer. Press V for three CPU Studio Voice AI modes, NovaSR, DeepFilterNet 3 or RNNoise, EQ, compression and a local mic test. Install on the server and all clients. Uses the bundled Concentus Opus codec.

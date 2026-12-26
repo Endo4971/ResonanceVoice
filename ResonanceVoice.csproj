@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <Import Project="..\tModLoader.targets" />
+  <ItemGroup>
+    <Reference Include="Microsoft.ML.OnnxRuntime" HintPath="lib\Microsoft.ML.OnnxRuntime.dll" Private="false" />
+    <Reference Include="Concentus" HintPath="lib\Concentus.dll" Private="false" />
+    <Compile Remove="Tests\**\*.cs" />
+  </ItemGroup>
+</Project>

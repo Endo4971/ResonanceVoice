@@ -1,0 +1,394 @@
+Mods: {
+	ResonanceVoice: {
+		HostOnly: Tylko gospodarz może zmieniać zasady czatu głosowego.
+
+		Items: {
+			Silencer: {
+				DisplayName: Tłumik
+				Tooltip:
+					'''
+					Wycisza głos lokalny. Podczas rozmowy przez radio osoby w pobliżu,
+					które nie odbierają transmisji, słyszą tylko stłumione mruczenie
+					Osoby w pobliżu odbiornika na twoim kanale nadal cię słyszą
+					'''
+			}
+
+			Airhead: {
+				DisplayName: Wiatrogłowy
+				Tooltip:
+					'''
+					Zmienia głowę w wentylator
+					Mów do mikrofonu, by odpychać graczy i stworzenia przed sobą
+					Zasięg podmuchu wynosi 14 bloków
+					'''
+			}
+
+			RadioMicrophone: {
+				DisplayName: Mikrofon
+				Tooltip: Kliknij PPM, aby ustawić kanał i zasięg mikrofonu.
+			}
+
+			RadioReceiver: {
+				DisplayName: Odbiornik radiowy
+				Tooltip: Kliknij prawym przyciskiem, aby ustawić kanał, głośność i zasięg.
+			}
+		}
+
+		Configs: {
+			VoiceServerConfig: {
+				DisplayName: Czat głosowy serwera
+
+				StormInterference: {
+					Label: Zakłócenia radiowe podczas burzy
+					Tooltip: Burze piaskowe, zamiecie i burze z piorunami zakłócają nadawanie i odbiór przez radio. Rozmowa w pobliżu pozostaje wyraźna.
+				}
+
+				StormStrength: {
+					Label: Siła zakłóceń radiowych podczas burzy (%)
+					Tooltip: 0% wyłącza efekt, 100% to wartość domyślna, 200% to maksimum.
+				}
+
+				UnderwaterVoice: {
+					Label: Głos pod wodą
+					Tooltip: Włącza oba efekty, gdy głowa mówiącego jest pod wodą.
+				}
+
+				UnderwaterVoiceStrength: {
+					Label: Efekt głosu pod wodą (%)
+					Tooltip: Reguluje tłumienie i odbicia głosu. Przy 0% głos brzmi jak na lądzie.
+				}
+
+				BubbleVolume: {
+					Label: Głośność bąbelków (%)
+					Tooltip: 0% wycisza bąbelki, 100% to zwykła głośność. Gdy postać może oddychać pod wodą, nie słychać bąbelków.
+				}
+
+				MonstersHearPlayers: {
+					Label: Potwory słyszą graczy
+					Tooltip: Cicha mowa przyciąga wrogów z 12 bloków, zwykła z 24, a krzyk z 40. Tłumik ukrywa głos.
+				}
+
+				LowHealthHallucinations: {
+					Label: Halucynacje przy niskim zdrowiu
+					Tooltip: Poniżej 30% zdrowia głosy innych graczy są lekko zniekształcone. Efekt nasila się w miarę utraty zdrowia.
+				}
+
+				CaveEcho: {
+					Label: Echo w jaskiniach
+					Tooltip: Dodaje echo pod ziemią z wyjątkiem chat i opuszczonych domów.
+				}
+
+				CaveEchoStrength: {
+					Label: Siła echa w jaskiniach (%)
+					Tooltip: 0% wyłącza efekt, 100% to wartość domyślna, 200% to maksimum.
+				}
+
+				AllowHighBitrate: {
+					Label: Zezwól na 192 kb/s
+					Tooltip: Domyślny limit to 128 kb/s. Przy wielu graczach czat głosowy przy 192 kb/s może działać niestabilnie.
+				}
+
+				AllowGhostVoice: {
+					Label: Pozwól duchom mówić
+					Tooltip: Duchy mogą szeptać w promieniu 12 bloków. Po wyłączeniu tej opcji mogą tylko słuchać.
+				}
+
+				AllowRadio: {
+					Label: Zezwól na radia
+					Tooltip: Wyłącz, aby rozmawiać tylko w pobliżu. Blokuje nadawanie i odbiór na wszystkich kanałach, w tym 0000.
+				}
+
+				RequireRadioHold: {
+					Label: Nadawanie po przytrzymaniu
+					Tooltip: Wszyscy muszą przytrzymać przycisk radia. Po zwolnieniu przycisku nadawanie trwa domyślnie jeszcze 1 sekundę. Każdy może ustawić ten czas.
+				}
+
+				AutoDisableRadio: {
+					Label: Automatycznie wyłączaj radio
+					Tooltip: Po przerwie wróć do rozmowy w pobliżu. Stan słuchawek i mikrofonu pozostaje bez zmian.
+				}
+
+				RadioIdleSeconds: {
+					Label: Czas bez nadawania (sekundy)
+					Tooltip: Od 5 do 3600 sekund. Mówienie przez radio zeruje licznik.
+				}
+
+				AllowBroadcast: {
+					Label: Zezwól na nadawanie ogólne na 0000
+					Tooltip: Wyłącz, aby zablokować nadawanie ogólne na 0000. Kanały od 0001 do 9999 pozostaną dostępne.
+				}
+			}
+		}
+
+		UI: {
+			HoldRadio: Radio (przytrzymaj)
+			RadioToggleMode: Przełączanie
+			RadioHoldMode: Przytrzymanie
+			RadioHoldForced: Przytrzymanie (serwer)
+			RadioControlHint: Kliknij, aby zmienić sposób obsługi radia.
+			RadioControlLocked: Serwer wymaga przytrzymania klawisza nadawania.
+			HoldRadioHint: Przytrzymaj, aby nadawać. Ustaw opóźnienie poniżej.
+			RadioRelease: Opóźnienie
+			RadioReleaseHint: Czas nadawania po zwolnieniu przycisku.
+			SecondsShort: s
+			RadioIdleNotice: Radio wyłączone z powodu bezczynności. Rozmowa w pobliżu.
+			VoiceWaves: Fale głosu
+			BoxWaves: Fale odbiornika
+			BoxVolume: Głośność
+			BoxRadius: Promień (bloki)
+			GhostMuted: Duchy są wyciszone
+			Whisper: Szept
+			RespawnMute: Cisza do odrodzenia
+			WhisperHint: Szept ducha słychać w promieniu 12 bloków. Duch nie może nadawać przez radio.
+			ConsentTitle: Dostęp do mikrofonu
+			ConsentCapture: Mod nagrywa twój głos z mikrofonu.
+			ConsentProcessing: Przetwarza głos na twoim komputerze, np. by usunąć szum.
+			ConsentServer: W grze wieloosobowej wysyła twój głos na serwer gry.
+			ConsentNear: Słychać cię w promieniu 90 bloków, nawet gdy mówisz przez radio.
+			ConsentRadio: Słyszą cię gracze z włączonym odbiorem na twoim kanale.
+			ConsentBroadcast: Kanał 0000 nadaje na wszystkich kanałach, jeśli serwer na to pozwala.
+			MicRelay: Ustawiony mikrofon nadaje pobliskie głosy przez radio.
+			ConsentBox: Gracze mogą postawić odbiornik i ustawić na nim twój kanał.
+			ConsentBoxAudience: Gdy jest włączony, słychać cię w pobliżu nawet bez słuchawek.
+			GuideWho: Kto mnie słyszy?
+			GuideTitle: Jak używać czatu głosowego
+			GuideNearby: W grze wieloosobowej po prostu mów. Gracze w pobliżu cię usłyszą.
+			GuidePanel: Otwórz panel. Kliknij ?, aby wyświetlić pomoc.
+			GuideMic: Włącz lub wyłącz mikrofon.
+			GuideHold: Przytrzymaj, gdy mówisz przez radio.
+			GuideToggle: Naciśnij, by nadać przez radio, i ponownie, by mówić lokalnie.
+			GuideHeadset: Włącz lub wyłącz odbiór radia.
+			GuideChannel: W zakładce Radio kliknij numer kanału.
+			GuideEnter: Wpisz kanał znajomych i naciśnij Enter.
+			GuidePaused: Podczas pierwszego czytania instrukcji mikrofon jest wyłączony.
+			GuideUnbound: Brak
+			GuideDone: Rozumiem
+			GuideBack: Wstecz
+			ConsentOff: Bez zgody mikrofon pozostanie wyłączony.
+			ConsentLater: Później
+			ConsentAccept: Akceptuję
+			IconAlpha: Przezroczystość
+			IconAlphaHelp: 0% pokazuje ikony, 100% je ukrywa.
+			Tilde: ~
+			Comma: ","
+			Off: Wył.
+			RadioTab: Radio
+			AudioTab: Dźwięk
+			PlayersTab: Gracze
+			DuckingTab: Ściszanie
+			EnhanceTab: Poprawa głosu
+			Online: ONLINE
+			Solo: SOLO
+			ResetSection: Resetuj kartę
+			BadgeHelp: Kliknij, by pokazywać ikony stale, przez 2 s lub nigdy.
+			NearbyOnly: Słyszą cię tylko gracze w promieniu 90 bloków.
+			ChannelLimit: Kanały 0001–9999. Nadawanie ogólne wyłączone.
+			ChannelLimitEdit: 0001–9999   Enter – zapisz   Esc – anuluj
+			BroadcastHint: 0000   Wszystkie kanały • Głośność 50%
+			ChannelHint: Kliknij numer kanału, aby go zmienić.
+			ChannelEdit: Enter – zapisz   Esc – anuluj
+			AutoBitrate: Auto
+			AutoBitrateHint: Tryb auto dobiera jakość dla każdego słuchacza.
+			BitrateLimit: Limit serwera to 128 kb/s.
+			TestHint: Tylko ty słyszysz test. Użyj słuchawek.
+			DuckingHint: 0% wycisza dźwięk, 100% zachowuje pierwotną głośność.
+			PlayersHint: Ustaw głośność gracza na 0%, by go wyciszyć.
+			InputError: Sprawdź mikrofon i uprawnienia.
+			OutputError: Sprawdź wyjście audio.
+			ChannelRange: Wybierz 0000–9999
+			LimitedRange: Wybierz 0001–9999
+			Channel: Kanał
+			Radio: Radio
+			Nearby: W pobliżu
+			Headset: Słuchawki
+			On: Wł.
+			Proximity: Rozmowa w pobliżu
+			RadioHud: Wskaźnik radia
+			Speakers: Kto mówi
+			MicMuted: Mikrofon wył.
+			Microphone: Mikrofon
+			NearbyVoices: Pobliskie głosy
+			Display: Wyświetlanie
+			WaveAlpha: Przezroczystość fal
+			Waves: Fale głosu
+			Mouth: Ruch ust
+			MyIcons: Moje ikony
+			OthersIcons: Inni gracze
+			Always: Stałe
+			Popup: Chwilowe
+			IconsOff: Ukryte
+			StopTest: Zatrzymaj test
+			MicTest: Testuj mikrofon
+			UnmuteFirst: Najpierw włącz mikrofon
+			Calibrate: Kalibruj
+			Gate: Próg szumu
+			Db: dB
+			Leveling: Auto. wzmocnienie
+			Kbps: kb/s
+			Denoiser: Filtr
+			Echo: Usuwanie echa
+			Input: Wejście
+			Output: Wyjście
+			DuckingLink: Głośność podczas mowy  >
+			ResetSettings: Resetuj wszystko
+			MicAndReceiverOn: Mikrofon i odbiór radia zostaną włączone.
+			MicOnlyOn: Mikrofon się włączy. Radia pozostaną wyłączone.
+			ResetAllPrompt: Zresetować ustawienia Resonance Voice Pro?
+			ResetLineOne: Zresetujemy profil głosu, urządzenia, głośność graczy,
+			ResetLineTwo: animacje i ściszanie gry.
+			ResetChannel: Tryb lokalny. Kanał 0001.
+			ResetPrompt: Zresetować „{0}”?
+			ResetRadio: Tryb lokalny, kanał 0001, ikony i animacje.
+			ResetVolumes: Mikrofon 125%, lokalnie 200%, radio 190%.
+			ResetAudio: Urządzenia systemowe, mikrofon 125%, Opus Auto.
+			ResetGate: Próg -48 dB, automatyczny poziom i usuwanie echa wł.
+			KeepProfile: Profil głosu i filtr szumu nie zmienią się.
+			ResetPlayers: Głośność wszystkich graczy wróci do 100%.
+			IncludeOffline: Dotyczy to też graczy offline.
+			UnmutePlayers: Znów usłyszysz wyciszonych graczy.
+			ResetDuckingOne: Podczas rozmowy muzyka, efekty i odgłosy otoczenia
+			ResetDuckingTwo: będą odtwarzane z 10% pierwotnej głośności.
+			ResetSelfDucking: Twój głos nie będzie już ściszać gry.
+			ResetProfile: Włączy się profil Naturalny z RNNoise.
+			ResetStudio: Studio AI wróci do trybu Zrównoważony.
+			ClearProfiles: Własny profil i kalibracja zostaną usunięte.
+			KeepKeys: Klawisze tModLoader pozostaną bez zmian.
+			Cancel: Anuluj
+			ResetAll: Resetuj wszystko
+			ResetDone: Ustawienia zresetowane
+			ResetError: Błąd zapisu
+			GameVolume: Głośność gry podczas rozmowy
+			Music: Muzyka
+			Effects: Efekty dźwiękowe
+			Ambient: Otoczenie
+			VadDuck: Ściszaj grę tylko po wykryciu mowy (Silero VAD)
+			MuteNoise: Automatycznie wyciszaj szum
+			VadHint: Wykrywa mowę każdego gracza osobno.
+			MuteNoiseHint: Wycisza szum w przerwach bez dodatkowego opóźnienia.
+			AdaptiveBuffer: Adaptacyjny bufor głosu
+			AdaptiveBufferHint: 20–200 ms dla każdego głosu. Po wyłączeniu zawsze 80 ms.
+			VadMissing: Silero VAD niedostępny. Ściszanie według głośności.
+			DuckSelf: Ściszaj, gdy mówię
+			DefaultVolumes: Domyślnie   10% / 10% / 10%
+			DefaultDevice: Domyślne systemu
+			EmptyPlayers: Tu pojawią się inni gracze w tym świecie.
+			SilencedNearby: Tłumik · Głos lokalny wyciszony
+			MutedStatus: Mikrofon wyłączony
+			Monitor: Test mikrofonu
+			All: Wszyscy
+			Near: Blisko
+			ChannelReply: Kanał
+			RadioDisabled: Serwer wyłączył radia
+			BroadcastDisabled: Kanał 0000 zablokowany
+			Panel: Panel głosu
+			Retuned: 0000 wył. • teraz 0001
+			Receiving: Odbiór wł.
+			ReceiverOff: Odbiór wył.
+			Muted: Mikrofon wyłączony
+			ZeroMic: Mikrofon 0%
+			Unmuted: Mikrofon włączony
+			SaveFailed: Błąd zapisu
+			Basic: Prosty
+			LoadingDeep: Ładowanie DeepFilterNet… Działa prosty filtr.
+			MissingDeep: DeepFilterNet niedostępny. Działa prosty filtr.
+			MissingRnNoise: RNNoise niedostępny. Działa prosty filtr.
+			LoadingNova: Ładowanie NovaSR… Działa tryb Zrównoważony.
+			MissingNova: NovaSR niedostępny. Działa tryb Zrównoważony.
+			NovaWarning: NovaSR • Tryb maksymalny może mocno obciążyć procesor.
+			CalibratedHint: Po kalibracji • Wzmocnienie i próg w karcie Dźwięk
+			LightHint: Łagodniejsze syczenie • małe obciążenie procesora
+			BalancedHint: Mniej syczenia • DeepFilterNet 3 • ok. 43 ms
+			DeepHint: DeepFilterNet 3 • opóźnienie ok. 43 ms • lokalnie
+			LocalTest: Test lokalny. Użyj słuchawek.
+			OriginalHint: Efekty wyłączone. Inne opcje w karcie Dźwięk.
+			NaturalHint: Delikatna korekcja głosu do rozmów.
+			PoorHint: Mniej dudnienia, wyraźniejsza mowa.
+			WarmHint: Cieplejszy bas i równiejsza głośność.
+			CustomHint: Zmiana profilu zachowuje twoje ustawienia.
+			Personal: Własne Studio AI
+			Original: Oryginalny
+			Natural: Naturalny
+			PoorMic: Słaby mikrofon
+			StudioVoice: Głos studyjny AI
+			Warm: Ciepły
+			Custom: Własny
+			Profile: Profil
+			Equalizer: Korektor
+			Compressor: Kompresor
+			Room: Pokój
+			Dereverb: Bez pogłosu
+			Bass: Niskie tony
+			Mid: Średnie tony
+			Treble: Wysokie tony
+			Threshold: Próg kompresji
+			Ratio: Kompresja
+			Maximum: Maksymalny
+			Balanced: Zrównoważony
+			Light: Lekki
+			Studio: Studio AI
+			Calibration: Kalibracja mikrofonu
+			Paused: Czat głosowy wstrzymany • nagranie tylko w pamięci RAM
+			BasicNoise: Prosta redukcja szumu
+			CalibrationWarning: Kalibracja na maksimum może mocno obciążyć procesor.
+			LightTip: Gdy spada FPS lub dźwięk przerywa, wybierz tryb Lekki.
+			QuietTip: Załóż słuchawki i zachowaj ciszę przez 5 sekund.
+			ReadTip: Czytaj przez 15 sekund, a potem porównaj nagrania.
+			Resume: Po wyjściu czat głosowy zostanie wznowiony.
+			Start: Rozpocznij
+			Loading: Lokalne ładowanie modeli…
+			SilenceStart: Nagranie zaczyna się od 5 sekund ciszy.
+			Compare: Porównywanie głosu przed i po obróbce
+			Recorded: Koniec nagrania. Możesz przestać mówić.
+			Adjusting: Dobieranie wzmocnienia, progu i korektora.
+			QuietTime: Zachowaj ciszę jeszcze przez {0} s
+			Measuring: Pomiar szumu tła. Jeszcze nic nie mów.
+			ReadTime: Czytaj na głos • zostało {0} s
+			PassageOne: Słyszysz, jak deszcz szumi za oknem?
+			PassageTwo: Przy starym kamiennym moście jest skrzynia.
+			PassageThree: Weź sześć pochodni i zejdź po drabinie.
+			PassageFour: Włączam teraz radio. Dobrze mnie słyszysz?
+			Repeat: Jeśli masz jeszcze czas, przeczytaj tekst ponownie.
+			Enabled: wł.
+			Disabled: wył.
+			NoiseResult: Szum {0} → {1} dB • Głos {2} → {3} dB
+			GainResult: Mikrofon {0}% • Próg {1} dB • {2}
+			EffectsResult: Declipper {0} • Bez pogłosu {1}
+			EqualizerResult: EQ {0} / {1} / {2} dB • Automatyczne wzmocnienie wył.
+			RetrySave: Nie udało się zapisać. Spróbuj ponownie.
+			Clipping: Przesterowanie. Zmniejsz wzmocnienie mikrofonu w systemie.
+			CompareTip: Porównaj to samo zdanie w słuchawkach.
+			Stop: Stop
+			Before: Przed
+			After: Po
+			CpuWarning: Tryb maksymalny może mocno obciążyć procesor.
+			Retry: Ponów
+			Apply: Zastosuj
+			Saved: Profil zapisany
+			ReplaceProfile: Zastąpi poprzednią kalibrację, wzmocnienie i próg.
+			ModelError: Wybrany model jest niedostępny.
+			ChooseLight: Kliknij Ponów i wybierz lżejszy tryb.
+			NoChanges: Ustawienia nie zostały zmienione.
+			Failed: Nie udało się ukończyć testu.
+			CheckAudio: Sprawdź urządzenia audio i spróbuj ponownie.
+			TooQuiet: Głos za cichy lub tło za głośne.
+			MoveCloser: Sprawdź wejście i zbliż się do mikrofonu.
+			StaySilent: Zachowaj ciszę przez pierwsze 5 sekund.
+			Discard: Wyjście usuwa nagranie. Anulowanie zachowuje ustawienia.
+			Declipper: Declipper
+		}
+
+		Keybinds: {
+			Microphone.DisplayName: Przełącz mikrofon
+			Panel.DisplayName: Panel głosu
+			Transmitter.DisplayName: Lokalnie / radio
+			Headset.DisplayName: Odbiór radia
+		}
+
+		Commands: {
+			Radio: {
+				Usage: /radio [0-9999]
+				Description: Wybierz kanał lub otwórz panel głosu
+			}
+		}
+	}
+}

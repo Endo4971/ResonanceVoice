@@ -1,0 +1,6 @@
+displayName = Resonance Voice Pro
+author = Endo4971
+version = 0.1.103
+side = Both
+dllReferences = Concentus, Microsoft.ML.OnnxRuntime
+buildIgnore = *.csproj, *.user, bin/*, obj/*, Tests/*, README.md
